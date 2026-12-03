@@ -1,0 +1,18 @@
+{
+  "id": "config_backup",
+  "name": "配置备份",
+  "version": "0.1.0",
+  "versionCode": 1,
+  "summary": "把一条龙的设置、插件数据和开发版插件打包成带时间的 zip，每天自动备份一次，保留最近 15 份；可以一键恢复，恢复前会先把当前设置再备份一份。",
+  "author": {
+    "name": "quy-lab",
+    "url": "https://github.com/quy-lab"
+  },
+  "homepage": "https://github.com/quy-lab/zzz-od-config-backup",
+  "risk": ["filesystem", "process"],
+  "compatibility": {
+    "minAppVersion": "0.0.0",
+    "minCoreApiVersion": 1,
+    "python": ">=3.11"
+  }
+}
